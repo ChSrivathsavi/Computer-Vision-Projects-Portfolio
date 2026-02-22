@@ -1,0 +1,86 @@
+# Computer Vision Projects Portfolio - Requirements.txt
+# This file contains all necessary dependencies for the computer vision projects
+
+# Core Computer Vision Libraries
+opencv-python==4.8.1.78
+opencv-contrib-python==4.8.1.78
+
+# Image Processing and Scientific Computing
+numpy==1.24.3
+scipy==1.10.1
+scikit-image==0.21.0
+Pillow==10.0.0
+
+# Machine Learning and Deep Learning
+torch==2.0.1
+torchvision==0.15.2
+tensorflow==2.13.0
+
+# Data Visualization
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# Image Augmentation
+albumentations==1.3.1
+
+# Model Deployment and Inference
+onnx==1.14.0
+onnxruntime==1.15.1
+
+# Data Handling
+pandas==2.0.3
+tqdm==4.65.0
+
+# Configuration and Utilities
+pyyaml==6.0.1
+jsonschema==4.17.3
+
+# Jupyter Notebook Support
+jupyter==1.0.0
+ipykernel==6.24.0
+ipywidgets==8.0.6
+notebook==6.5.4
+
+# Image Quality Metrics
+psnr==1.0.0
+ssim==1.0.0
+
+# Additional Utilities
+pathlib2==2.3.7
+click==8.1.6
+colorama==0.4.6
+
+# Development and Testing
+pytest==7.4.0
+pytest-cov==4.1.0
+black==23.3.0
+flake8==6.0.0
+
+# Optional: GPU Support (uncomment if you have CUDA)
+# torch-audio==2.0.2+cu118 --extra-index-url https://download.pytorch.org/whl/cu118
+# torchvision==0.15.2+cu118 --extra-index-url https://download.pytorch.org/whl/cu118
+# torchaudio==2.0.2+cu118 --extra-index-url https://download.pytorch.org/whl/cu118
+
+# Optional: Advanced Image Processing (uncomment if needed)
+# imageio==2.31.1
+# imageio-ffmpeg==0.4.8
+# tifffile==2023.7.18
+
+# Optional: Web Framework for Demo Applications (uncomment if needed)
+# flask==2.3.2
+# streamlit==1.25.0
+# fastapi==0.101.0
+
+# Optional: Database Support (uncomment if needed)
+# sqlite3  # Built-in with Python
+# sqlalchemy==2.0.19
+
+# Optional: Cloud Storage (uncomment if needed)
+# boto3==1.28.1  # AWS S3
+# google-cloud-storage==2.10.0  # Google Cloud Storage
+# azure-storage-blob==12.17.0  # Azure Blob Storage
+
+# Version Pinning for Reproducibility
+# All packages are pinned to specific versions to ensure reproducibility
+# To update: pip install --upgrade <package-name>
+# To generate new requirements: pip freeze > requirements.txt
